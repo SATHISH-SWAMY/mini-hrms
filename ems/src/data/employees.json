@@ -1,0 +1,20 @@
+ [
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "department": "Engineering",
+    "role": "Frontend Developer",
+    "dateOfJoining": "2022-05-01",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "department": "HR",
+    "role": "HR Manager",
+    "dateOfJoining": "2021-03-15",
+    "status": "Inactive"
+  }
+]
