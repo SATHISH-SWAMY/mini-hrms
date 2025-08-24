@@ -46,7 +46,7 @@ function EmployeeList() {
       {/* Header */}
       <header className='bg-white shadow-sm border-b border-gray-200 p-6 sm:p-6'>
         <div className='flex flex-col sm:flex-row sm:justify-between sm:items-center gap-4'>
-          <div className="text-center sm:text-left">
+          <div className=" sm:text-left">
             <h1  className="text-xl sm:text-2xl font-bold text-gray-900">Employee Management System</h1>
             <p className='text-gray-600 mt-1 text-sm sm:text-base' >Manage your team efficiently</p>
           </div>
